@@ -89,7 +89,7 @@
                             <td><button type="button" class="repeat-list-remove ui-button ui-widget ui-corner-all">{@ldapadmin~main.button.remove@}</button></td>
                         </tr>
                     </template>
-                    <button type="button" class="repeat-list-add ui-button ui-widget ui-corner-all">{@ldapadmin~main.button.add.userSearch@}</button>
+                    <button type="button" class="repeat-list-add ui-button ui-widget ui-corner-all">+ {@ldapadmin~main.button.add.userSearch@}</button>
                     <p class="ldap-user-searches-error ldap-test-fail ldap-result-hide">{@ldapadmin~main.message.userSearches.incomplete.js@}</p>
                 </div>
             </fieldset>
@@ -123,7 +123,7 @@
                             <button type="button" class="repeat-list-remove" ui-button ui-widget ui-corner-all>{@ldapadmin~main.button.remove@}</button>
                         </div>
                     </template>
-                    <button type="button" class="repeat-list-add ui-button ui-widget ui-corner-all">{@ldapadmin~main.button.add@}</button>
+                    <button type="button" class="repeat-list-add ui-button ui-widget ui-corner-all">+ {@ldapadmin~main.button.add@}</button>
                 </div>
             </fieldset>
 
